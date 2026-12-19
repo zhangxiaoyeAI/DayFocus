@@ -2,7 +2,7 @@
 
 专注便签是一款免费的 Mac 桌面置顶便签。你可以在同一张便签上安排当天的任务、拆分步骤、记录用时。工作中断前，在「回来先做什么」里记下下一步，回来时就能接着做。
 
-**[下载专注便签 1.1.7（ZIP）](https://github.com/zhangxiaoyeAI/DayFocus-Mac/releases/download/v1.1.7/DayFocus-1.1.7-arm64.zip)**
+**[下载专注便签 1.1.7（ZIP）](https://github.com/zhangxiaoyeAI/DayFocus/releases/download/v1.1.7/DayFocus-1.1.7-arm64.zip)**
 
 适用于搭载 Apple 芯片的 Mac，需 macOS 14 或更高版本。点击屏幕左上角的苹果菜单，选择「关于本机」即可查看芯片和系统版本。
 
